@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Jack Kinn",
+    "major": "Manufacturing Technology",
+    "gradYear": "2027",
+    "position": "",
+    "photo": "/assets/img/members/jack.webp"
+  },
+  {
+    "name": "James Plott",
+    "major": "History",
+    "gradYear": "2027",
+    "position": "",
+    "photo": "/assets/img/members/james.webp"
+  },
+  {
+    "name": "Nathan DeVanna",
+    "major": "Pharmacy",
+    "gradYear": "2027",
+    "position": "",
+    "photo": "/assets/img/members/nathan.webp"
+  },
+  {
+    "name": "Ben Westover",
+    "major": "Computer Engineering",
+    "gradYear": "2028",
+    "position": "Secretary",
+    "photo": "/assets/img/members/ben.webp"
+  },
+  {
+    "name": "Matthew Wilt",
+    "major": "Civil Engineering",
+    "gradYear": "2028",
+    "position": "President",
+    "photo": "/assets/img/members/matt.webp"
+  },
+  {
+    "name": "Adrien Herrman",
+    "major": "Computer Engineering",
+    "gradYear": "2028",
+    "position": "Vice President",
+    "photo": "/assets/img/members/adrien.webp"
+  },
+  {
+    "name": "Noah Sumerauer",
+    "major": "Computer Science",
+    "gradYear": "2028",
+    "position": "Vice President of Health & Saftey",
+    "photo": "/assets/img/members/noah.webp"
+  },
+  {
+    "name": "Dirk Carron",
+    "major": "Electrical Engineering",
+    "gradYear": "2028",
+    "position": "Treasurer",
+    "photo": "/assets/img/members/dirk.webp"
+  },
+  {
+    "name": "Dylan Cooley",
+    "major": "Manufacturing Technology",
+    "gradYear": "2026",
+    "position": "",
+    "photo": "/assets/img/members/dylanc.webp"
+  },
+  {
+    "name": "Violet Phillips",
+    "major": "Criminal Justice",
+    "gradYear": "2028",
+    "position": "Marshal",
+    "photo": "/assets/img/members/vi.webp"
+  },
+  {
+    "name": "Austin Hutton",
+    "major": "Computer Engineering",
+    "gradYear": "2027",
+    "position": "",
+    "photo": "/assets/img/members/austin.webp"
+  },
+  {
+    "name": "Dylan Everitt",
+    "major": "Enviornmental & Field Biology",
+    "gradYear": "2028",
+    "position": "",
+    "photo": "/assets/img/members/dylane.webp"
+  },
+  {
+    "name": "Randy Blatnik",
+    "major": "Civil Engineering",
+    "gradYear": "2028",
+    "position": "",
+    "photo": ""
+  },
+  {
+    "name": "Adian Setta",
+    "major": "Enviornmental & Field Biology",
+    "gradYear": "2028",
+    "position": "",
+    "photo": ""
+  },
+  {
+    "name": "John Divelbiss",
+    "major": "Electrical Engineering",
+    "gradYear": "2029",
+    "position": "Chaplain",
+    "photo": "/assets/img/members/john.webp"
+  },
+  {
+    "name": "William Lewis",
+    "major": "Computer Engineering",
+    "gradYear": "2029",
+    "position": "Scholarship",
+    "photo": "/assets/img/members/william.webp"
+  },
+  {
+    "name": "Zach Gray",
+    "major": "Bio Chemistry",
+    "gradYear": "2030",
+    "position": "Recruitment",
+    "photo": ""
+  },
+  {
+    "name": "Conor Mchale",
+    "major": "",
+    "gradYear": "2030",
+    "position": "Historian",
+    "photo": ""
+  },
+  {
+    "name": "Kohei Oami",
+    "major": "",
+    "gradYear": "2030",
+    "position": "",
+    "photo": ""
+  },
+  {
+    "name": "Cole Aber",
+    "major": "",
+    "gradYear": "2030",
+    "position": "",
+    "photo": ""
+  }
+]
