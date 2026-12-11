@@ -11,7 +11,7 @@
   overflow: hidden;
   color: #fff;
   background:
-    url("../assets/img/Alumni_Fall_2025.jpg") center 44% / cover no-repeat;
+    var(--parents-hero, url("../assets/img/Alumni_Fall_2025.jpg")) center 44% / cover no-repeat;
 }
 
 .parents-hero-shade {
@@ -357,6 +357,7 @@
 }
 
 .beyond-photo img {
+  height: auto;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;

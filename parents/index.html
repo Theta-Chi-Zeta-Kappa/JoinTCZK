@@ -12,6 +12,7 @@
   <!-- Parent-page-only prototype stylesheet embedded for preview -->
     <link rel="stylesheet" href="/css/parents.css" />
 
+<script defer src="/js/recruitment-content.js"></script>
 </head>
 
 <body>
@@ -322,7 +323,7 @@
     <section class="parents-section beyond-section">
       <div class="parents-container beyond-layout">
         <div class="beyond-photo">
-          <img src="/assets/img/Theta-Chi-Alumni-Homecoming.png"
+          <img width="1276" height="1242" data-recruitment-slot="parents-alumni" src="/assets/img/Theta-Chi-Alumni-Homecoming.png"
                alt="An earlier generation of Theta Chi Zeta Kappa members" />
         </div>
 
@@ -381,23 +382,14 @@
             </div>
           </article>
 
-          <article class="contact-card">
-            <img class="contact-member-photo"
-                 src="/assets/img/members/dirk.webp"
-                 alt="Dirk Carron, Recruitment Chair"
-                 onerror="this.onerror=null; this.src='/assets/img/ZKIcon.png'; this.classList.add('contact-member-photo-fallback');" />
+          <article class="contact-card" id="recruitment-contacts">
+            <img class="contact-member-photo contact-member-photo-fallback" src="/assets/img/ZKIcon.png" alt="">
             <div>
-              <p class="contact-label">Collegiate Contact</p>
-              <h3>Dirk Carron</h3>
-              <p class="contact-role">Recruitment Chair</p>
-              <p>
-                Dirk can answer questions about recruitment, how rush works, the pledging
-                process, membership expectations, and what students can expect while joining
-                Theta Chi.
-              </p>
-              <a class="button button-dark contact-email-button" href="mailto:d-carron@onu.edu" data-email="d-carron@onu.edu" data-label="Contact Dirk">Contact Dirk</a>
-            </div>
-          </article>
+            <p class="contact-label">Collegiate Contact</p><h3>Recruitment Chair</h3>
+            <p data-contact-names></p>
+            <p>Ask about recruitment, pledging, membership expectations, or what to expect when joining Theta Chi.</p>
+            <a class="button button-dark" data-contact-link href="/interest/">Contact recruitment</a>
+          </div></article>
         </div>
 
         <div class="additional-resources">

@@ -5,7 +5,7 @@
   align-items: flex-end;
   overflow: hidden;
   color: #fff;
-  background: url("../assets/img/Theta Chi Fall 2025 Header.jpg") center 44% / cover no-repeat;
+  background: var(--interest-hero, url("../assets/img/Theta Chi Fall 2025 Header.jpg")) center 44% / cover no-repeat;
 }
 .interest-hero-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(8,8,8,.82),rgba(8,8,8,.46) 58%,rgba(8,8,8,.2)); }
 .interest-hero-content { position:relative; z-index:2; width:min(850px,calc(100% - 40px)); margin-left:clamp(20px,7vw,110px); padding:110px 0 86px; }
