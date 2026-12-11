@@ -53,7 +53,7 @@
 
   async function load() {
     try {
-      const response = await fetch("/data/brothers.json");
+      const response = await fetch("https://tczk-admin-api.jackkinn13.workers.dev/api/public/recruitment/brothers");
       if (!response.ok) throw new Error("Roster unavailable");
       render(await response.json());
     } catch {
