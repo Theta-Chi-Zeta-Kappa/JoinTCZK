@@ -4,7 +4,7 @@
   const noUpcoming = document.getElementById("noUpcomingEvents");
   const pastSection = document.getElementById("past-events");
   const pastGrid = document.getElementById("pastEventsGrid");
-  const fallbackLogo = "/assets/img/mainlogo.png";
+  const fallbackLogo = "/assets/img/recruitment-event.webp";
 
   const esc = v => String(v ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#039;");
   function dateText(e){ return e.date.toLocaleDateString(undefined,{timeZone:'America/New_York',weekday:"long",month:"long",day:"numeric",year:"numeric"}); }
@@ -22,8 +22,17 @@
   }
 
   function pastCard(e){
-    const a=document.createElement("article"); a.className=`past-event-card${e.image?"":" no-image"}`;
-    a.innerHTML=`${e.image?`<img src="${esc(e.image)}" alt="${esc(e.name)}" loading="lazy">`:""}<div class="past-event-content"><div class="event-date">${esc(dateText(e))}</div><h3>${esc(e.name)}</h3>${e.description?`<p>${esc(e.description)}</p>`:""}</div>`;
+    const a=document.createElement("article"); a.className="past-event-card";
+    const photo=document.createElement("img");
+    function showLogo(){
+      photo.onerror=null;
+      photo.alt="";
+      photo.className="past-event-placeholder";
+      photo.src=fallbackLogo;
+    }
+    if(e.image){photo.alt=e.name;photo.onerror=showLogo;photo.src=e.image;}else showLogo();
+    a.innerHTML=`<div class="past-event-content"><div class="event-date">${esc(dateText(e))}</div><h3>${esc(e.name)}</h3>${e.description?`<p>${esc(e.description)}</p>`:""}</div>`;
+    a.prepend(photo);
     if (e.link && /^https?:\/\//i.test(e.link)) {
       const link=document.createElement("a"); link.href=e.link; link.textContent="Event details"; a.lastElementChild.append(link);
     }

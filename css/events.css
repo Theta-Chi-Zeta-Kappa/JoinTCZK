@@ -43,3 +43,5 @@
 .events-contact-card p:not(.eyebrow) { margin:0; max-width:700px; color:#c9c5c0; line-height:1.65; }
 @media(max-width:900px){ .upcoming-events-grid{grid-template-columns:1fr}.past-events-grid{grid-template-columns:repeat(2,1fr)} }
 @media(max-width:650px){ .events-hero{min-height:540px}.events-hero-content{width:calc(100% - 36px);padding:90px 0 55px}.events-section{padding:68px 18px}.event-card{grid-template-columns:1fr}.event-image{height:220px}.past-events-grid{grid-template-columns:1fr}.events-contact-section{padding:55px 18px}.events-contact-card{padding:34px 28px;display:block}.events-contact-card .button{margin-top:24px}.no-events-card{padding:30px 24px} }
+
+.past-event-card img.past-event-placeholder{object-fit:contain;padding:1rem;box-sizing:border-box;background:#1c1c1c}
