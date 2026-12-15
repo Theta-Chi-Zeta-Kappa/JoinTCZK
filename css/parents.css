@@ -576,3 +576,7 @@
 
 /* Graceful fallback when a contact portrait has not yet been added. */
 .contact-member-photo-fallback { object-fit: contain !important; padding: 28px; background: #f1e4d1; }
+
+.contact-portraits { display: grid; gap: .5rem; align-content: start; }
+.contact-card .contact-member-photo-fallback { box-sizing: border-box; background: #1c1c1c; }
+@media (max-width: 760px) { .contact-portraits { grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); } }

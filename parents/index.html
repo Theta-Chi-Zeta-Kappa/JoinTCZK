@@ -10,9 +10,10 @@
   <link rel="stylesheet" href="/css/recruitment.css?v=recruitment-photo-layout-2" />
 
   <!-- Parent-page-only prototype stylesheet embedded for preview -->
-    <link rel="stylesheet" href="/css/parents.css" />
+    <link rel="stylesheet" href="/css/parents.css?v=roster-contacts" />
 
 <script defer src="/js/recruitment-content.js"></script>
+<script defer src="/js/family-contacts.js"></script>
 </head>
 
 <body>
@@ -365,25 +366,22 @@
 
         <div class="contact-grid">
           <article class="contact-card">
-            <img class="contact-member-photo"
-                 src="/assets/img/members/jack.webp"
-                 alt="Jack Kinn, Chapter President"
-                 onerror="this.onerror=null; this.src='/assets/img/ZKIcon.png'; this.classList.add('contact-member-photo-fallback');" />
+            <div data-president-photos><img class="contact-member-photo contact-member-photo-fallback" src="/assets/img/mainlogo.png" alt=""></div>
             <div>
               <p class="contact-label">Collegiate Contact</p>
-              <h3>Jack Kinn</h3>
-              <p class="contact-role">Chapter President</p>
+              <h3 data-president-name>Chapter President</h3>
+              <p class="contact-role" data-president-role hidden>Chapter President</p>
               <p>
-                Jack can answer general questions about Theta Chi, including academics,
+                The chapter president can answer general questions about Theta Chi, including academics,
                 chapter life, time commitments, housing, costs, safety, and campus involvement,
                 or help connect families with the right resource.
               </p>
-              <a class="button button-dark contact-email-button" href="mailto:j-kinn@onu.edu" data-email="j-kinn@onu.edu" data-label="Contact Jack">Contact Jack</a>
+              <a class="button button-dark contact-email-button" href="mailto:president@tczk.org" data-email="president@tczk.org" data-label="Contact the president">Contact the president</a>
             </div>
           </article>
 
           <article class="contact-card" id="recruitment-contacts">
-            <img class="contact-member-photo contact-member-photo-fallback" src="/assets/img/ZKIcon.png" alt="">
+            <div class="contact-portraits" data-recruitment-photos><img class="contact-member-photo contact-member-photo-fallback" src="/assets/img/mainlogo.png" alt=""></div>
             <div>
             <p class="contact-label">Collegiate Contact</p><h3>Recruitment Chair</h3>
             <p data-contact-names></p>
