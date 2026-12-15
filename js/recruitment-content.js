@@ -15,7 +15,7 @@ if (previewValid) {
   else if(previewSlot.endsWith("-hero"))document.documentElement.style.setProperty("--"+previewSlot,'url("'+encodeURI(previewPath)+'")');
 }
 
-window.recruitmentContent.then(({images,contacts}) => {
+window.recruitmentContent.then(({images}) => {
   for (const {slot,path,alt} of images) {
     if (previewValid && slot===previewSlot) continue;
     if (!/^\/assets\/img\/[\w .-]+$/.test(path)) continue;
@@ -31,11 +31,6 @@ window.recruitmentContent.then(({images,contacts}) => {
     };
     const page = location.pathname.split("/").filter(Boolean)[0] || "home";
     if (image || slot===page+"-hero") preload.src = path;
-  }
-  const names = document.querySelector("[data-contact-names]");
-  if (names) {
-    names.textContent = [contacts.primaryName,contacts.secondaryName].filter(Boolean).join(" and ");
-    if (contacts.alias) document.querySelector("[data-contact-link]").href = "mailto:"+contacts.alias;
   }
 }).catch(() => { /* Repository images and the interest form remain available. */ });
 

@@ -31,13 +31,12 @@
     document.querySelector("[data-president-photos]").replaceChildren(portrait(president, president.name));
   });
 
-  Promise.all([roster, window.recruitmentContent]).then(([people, {contacts}]) => {
-    const names = [contacts.primaryName, contacts.secondaryName].filter(name => normalize(name));
-    if (!names.length) return;
-    const images = names.map(name => {
-      const matches = people.filter(person => normalize(person.name) === normalize(name));
-      return portrait(matches.length === 1 ? matches[0] : null, name);
-    });
-    document.querySelector("[data-recruitment-photos]").replaceChildren(...images);
-  }).catch(() => { /* Keep the default chapter logo when contacts are unavailable. */ });
+  roster.then(people => {
+    const chairs = people.filter(person => normalize(person.position) === "recruitment");
+    if (!chairs.length) return;
+    document.querySelector("[data-recruitment-names]").textContent = chairs.map(person => person.name).join(" and ");
+    document.querySelector("[data-recruitment-photos]").replaceChildren(
+      ...chairs.map(person => portrait(person, person.name))
+    );
+  });
 })();
